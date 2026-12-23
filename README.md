@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @Marloh48
-- 👀 I’m interested in completing my Bachelors.
-- 🌱 I’m currently learning Mobile Applications.
-- 💞️ I’m looking to collaborate on GitHub for further understanding on Mobile development.
-- 📫 How to reach me marlo.holley@saintleo.edu
+### Hi, I'm Marlo Holley 👋
+**IT, Quality Assurance & Technical Compliance Specialist**
 
-<!---
-Marloh48/Marloh48 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+* 🔍 **Focus Areas:** Mobile Device Diagnostics, Field QA Testing, Data Privacy (PII), and Technical Support
+* 🛠️ **Tools & Workflows:** Android Logcat, ADB, MDM Device Health Alerts, Secure Portals, Root-Cause Analysis
+* 🎓 **Education:** A.S. in Information Technology (Saint Leo University) | B.S. in Accounting (In Progress)
+* 📫 **Contact:** marloholley@outlook.com
